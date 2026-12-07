@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "3.13",
-  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.13/ZiiMusic-v3.13.apk",
-  "notes": "Fixed the update install step doing nothing after tapping Install. The system confirmation now appears as it should, and if anything goes wrong the app falls back to the normal installer instead of staying silent."
+  "versionCode": 28,
+  "versionName": "3.14",
+  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.14/ZiiMusic-v3.14.apk",
+  "notes": "Songs now survive connecting your VPN: if the network changes mid-song, Zii Music reconnects and resumes at the same spot instead of sitting buffering. A buffering watchdog also recovers a stalled song automatically."
 }
