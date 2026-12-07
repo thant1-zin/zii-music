@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "3.11",
-  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.11/ZiiMusic-v3.11.apk",
-  "notes": "Fixed the update download getting stuck on Preparing download — it now shows real progress and tells you if the connection stalls. Lyrics also light up a second earlier so they match the singing, and you can fine-tune the timing in Settings."
+  "versionCode": 26,
+  "versionName": "3.12",
+  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.12/ZiiMusic-v3.12.apk",
+  "notes": "Better sound: songs now play at full audio quality instead of the low data-saving tier. New Noise reduction (on by default) cuts rumble and hiss while keeping vocals clear, and Volume boost in Settings lifts quiet songs."
 }
