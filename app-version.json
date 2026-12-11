@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "3.16",
-  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.16/ZiiMusic-v3.16.apk",
-  "notes": "Zii Music now bypasses your VPN by itself, so songs play with VPN on, any country server. / VPN ဖွင့်ထားလည်း Zii Music က သူ့ဘာသာ VPN ကျော်ချိတ်ပြီး သီချင်း နားထောင်လို့ ရပါမယ်။"
+  "versionCode": 31,
+  "versionName": "3.17",
+  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.17/ZiiMusic-v3.17.apk",
+  "notes": "Crash fix: playing a song no longer exits the app. VPN-on listening included. / သီချင်းဖွင့်ရင် app ထွက်သွားတာ ပြင်ပြီးပါပြီ။"
 }
