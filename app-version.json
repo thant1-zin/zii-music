@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "3.18",
-  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.18/ZiiMusic-v3.18.apk",
-  "notes": "VPN-on listening: bypass stream route first, no more endless buffering. / VPN ဖွင့်ထားလည်း သီချင်း နားထောင်လို့ ရပါမယ်။"
+  "versionCode": 33,
+  "versionName": "3.19",
+  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.19/ZiiMusic-v3.19.apk",
+  "notes": "Play with any VPN connected — no VPN settings to touch. / ဘာ VPN ချိတ်ချိတ် သီချင်း ဖွင့်လို့ ရပါမယ်။"
 }
