@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "3.15",
-  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.15/ZiiMusic-v3.15.apk",
-  "notes": "Search now leads to a new same-vibe song instead of another version of the same song. / ရှာထားတဲ့ သီချင်းကို ဖွင့်ပြီးရင် နောက်တစ်ပုဒ်က vibe တူ သီချင်းအသစ် လာပါမယ် — version အမျိုးမျိုး ဆက်တိုက် မလာတော့ပါဘူး။"
+  "versionCode": 30,
+  "versionName": "3.16",
+  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.16/ZiiMusic-v3.16.apk",
+  "notes": "Zii Music now bypasses your VPN by itself, so songs play with VPN on, any country server. / VPN ဖွင့်ထားလည်း Zii Music က သူ့ဘာသာ VPN ကျော်ချိတ်ပြီး သီချင်း နားထောင်လို့ ရပါမယ်။"
 }
