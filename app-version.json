@@ -1,6 +1,1 @@
-{
-  "versionCode": 34,
-  "versionName": "3.20",
-  "apkUrl": "https://github.com/thant1-zin/zii-music/releases/download/v3.20/ZiiMusic-v3.20.apk",
-  "notes": "Liquid-glass redesign: new Home, Daily Mixes, background themes, blur-level slider. / ဒီဇိုင်းအသစ် — Home အသစ်၊ theme တွေ၊ blur slider ပါဝင်ပါတယ်။"
-}
+{"versionCode":36,"versionName":"3.22","apkUrl":"https://github.com/thant1-zin/zii-music/releases/download/v3.22/ZiiMusic-v3.22.apk","notes":"Download fix: PO tokens minted in-app (no sign-in) + all v3.21 themes/logo/language/queue/glass improvements / Download ပြင်ဆင်မှု: PO token app အတွင်း ထုတ်ယူ (sign-in မလို) + v3.21 theme/logo/ဘာသာစကား/queue/glass အားလုံး"}
